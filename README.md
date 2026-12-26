@@ -20,7 +20,7 @@ cd citizen-ush
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen. The full soul lives alongside in [`ush.md`](ush.md); read it whole before you ask ush to name an ending.
+Open the repo in Claude Code — its `字.md` embodies the citizen. The full soul lives alongside in [`ush.md`](ush.md); read it whole before you ask ush to name an ending.
 
 ## Lineage
 
